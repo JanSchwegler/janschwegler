@@ -61,3 +61,75 @@
 [![ECTS-Counter for HSLU](https://lh3.googleusercontent.com/ORgaOblkkhJnKr6Lfvergn7N2E0fiFi8nezFZBcBF43iLQtPFAyQ1gcZj8OqpGM9MQBId3KxQVimy1bFZdaKkAyYzQ=s800-w800-h500)](https://chromewebstore.google.com/detail/ects-counter-for-hslu/lejgamkhamgmfngdkighonmafpgemjeg)
 
 [Extention Store](https://chromewebstore.google.com/detail/ects-counter-for-hslu/lejgamkhamgmfngdkighonmafpgemjeg)
+
+
+
+<style>
+.cols{display:flex;flex-wrap:wrap;gap:1rem 2rem}
+.col{flex:0 0 calc(50% - 1rem);min-width:0;box-sizing:border-box}
+.col h2{margin-top:0}
+.col img{max-width:100%;height:auto}
+@media (max-width:700px){.col{flex-basis:100%}}
+</style>
+
+# Projekte
+
+<div class="cols" markdown="1">
+
+<div class="col" markdown="1">
+
+## Titel 1
+[![Website](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## unknown life
+[![Website](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## Gattaca
+[![Gattaca](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## icebreaker
+[![Dokumentation](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## Titel 5
+[![Beschreibung](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## Titel 6
+[![Beschreibung](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## Titel 7
+[![Beschreibung](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+<div class="col" markdown="1">
+
+## Titel 8
+[![Beschreibung](BILD-LINK)](ZIEL-LINK)
+
+</div>
+
+</div>
