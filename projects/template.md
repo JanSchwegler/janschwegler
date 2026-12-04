@@ -37,5 +37,5 @@ Music: Name · Assets: Name
 [← Back to Projects](/janschwegler/projects#filter-featured){: .back}
 
 <script>
-try{var f=sessionStorage.getItem('projects-filter');if(f)document.querySelectorAll('a.back').forEach(function(a){a.href='/janschwegler/projects/#filter-'+f})}catch(e){}
+try{var f=sessionStorage.getItem('projects-filter');if(f)document.querySelectorAll('a.back').forEach(function(a){a.href='/janschwegler/projects#filter-'+f})}catch(e){}
 </script>
