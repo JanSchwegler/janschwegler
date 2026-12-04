@@ -29,28 +29,28 @@ These are some of the things I've been building and exploring. Have a look aroun
 
 <div class="col" data-category="websites explorations" markdown="1">
 
-## [unknown life]([LINK](https://janschwegler.github.io/di-compp/))
+## [unknown life](https://janschwegler.github.io/di-compp/)
 [![unknown life](https://github.com/JanSchwegler/di-compp/blob/main/assets/images/image_001.png?raw=true)](https://janschwegler.github.io/di-compp/)
 
 </div>
 
 <div class="col" data-category="websites experiences" markdown="1">
 
-## [Gattaca]([LINK](https://janschwegler.github.io/di-dides-gattaca/))
+## [Gattaca](https://janschwegler.github.io/di-dides-gattaca/))
 [![Gattaca](https://github.com/JanSchwegler/di-dides-gattaca/blob/main/assets/files/stillframe-gattaca-02.png?raw=true)](https://janschwegler.github.io/di-dides-gattaca/)
 
 </div>
 
 <div class="col" data-category="experiences" markdown="1">
 
-## [icebreaker]([LINK](https://janschwegler.github.io/di-CO_128/#5-group-project))
+## [icebreaker](https://janschwegler.github.io/di-CO_128/#5-group-project))
 [![icebreaker](https://github.com/JanSchwegler/di-CO_128/blob/main/kurzdokumentation/Bilder/installation_07.jpg?raw=true)](https://janschwegler.github.io/di-CO_128/#5-group-project)
 
 </div>
 
 <div class="col" data-category="websites experiences" markdown="1">
 
-## [Radiohead]([LINK](https://janschwegler.github.io/kiweb/v2.2.2_radiohead/))
+## [Radiohead](https://janschwegler.github.io/kiweb/v2.2.2_radiohead/))
 [![Radiohead](https://github.com/JanSchwegler/kiweb/blob/main/dokumentation/screenshots/sprint_2_02.png?raw=true)](https://janschwegler.github.io/kiweb/v2.2.2_radiohead/)
 
 </div>
@@ -76,7 +76,7 @@ These are some of the things I've been building and exploring. Have a look aroun
 
 </div>
 
-<div class="col" data-category="websites explorations" markdown="1">
+<div class="col" data-category="websites" markdown="1">
 
 ## [ECTS-Counter for HSLU](https://chromewebstore.google.com/detail/ects-counter-for-hslu/lejgamkhamgmfngdkighonmafpgemjeg)
 [![Patched up](https://lh3.googleusercontent.com/ORgaOblkkhJnKr6Lfvergn7N2E0fiFi8nezFZBcBF43iLQtPFAyQ1gcZj8OqpGM9MQBId3KxQVimy1bFZdaKkAyYzQ=s800-w800-h500)](https://chromewebstore.google.com/detail/ects-counter-for-hslu/lejgamkhamgmfngdkighonmafpgemjeg)
