@@ -1,4 +1,4 @@
-[← Projects](/janschwegler/#filter-featured){: .back}
+[← Projects](/janschwegler/projects#filter-featured){: .back}
 
 # Project Title
 One sentence: what it is and what makes it special.
@@ -34,7 +34,7 @@ Two to three sentences. What was the starting question or idea, and what came ou
 Music: Name · Assets: Name
 
 ---
-[← Back to Projects](/janschwegler/#filter-featured){: .back}
+[← Back to Projects](/janschwegler/projects#filter-featured){: .back}
 
 <script>
 try{var f=sessionStorage.getItem('projects-filter');if(f)document.querySelectorAll('a.back').forEach(function(a){a.href='/projects/#filter-'+f})}catch(e){}
