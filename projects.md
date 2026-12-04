@@ -22,8 +22,9 @@ These are some of the things I've been building and exploring. Have a look aroun
 
 <div class="col" data-category="websites explorations" markdown="1">
 
-## [The Shader Planetarium](https://justraika.github.io/Men5/dist/index.html)
-[![The Shader Planetarium](https://raw.githubusercontent.com/JustRaika/Men5/refs/heads/main/abgabe/Bilder/Screenshot_01.png?raw=true)](https://justraika.github.io/Men5/dist/index.html)
+[## [The Shader Planetarium](https://justraika.github.io/Men5/dist/index.html)
+![The Shader Planetarium](https://raw.githubusercontent.com/JustRaika/Men5/refs/heads/main/abgabe/Bilder/Screenshot_01.png?raw=true)
+Description](https://justraika.github.io/Men5/dist/index.html)
 
 </div>
 
