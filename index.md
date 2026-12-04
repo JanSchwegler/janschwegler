@@ -88,17 +88,19 @@ These are some of the things I've been building and exploring. Have a look aroun
 <script>
 const FILTERS = [
   {id: 'all',           label: 'All'},
+  {id: 'featured',      label: 'Featured'},
   {id: 'games',         label: 'Games'},
   {id: 'experiences',   label: 'Experiences'},
   {id: 'websites',      label: 'Websites'},
-  {id: 'explorations', label: 'Explorations'}
+  {id: 'explorations',  label: 'Explorations'}
 ];
+const DEFAULT = 'featured';
 const PREFIX = 'filter-';
 const nav = document.getElementById('filter');
 nav.innerHTML = FILTERS.map(f => '<a href="#' + PREFIX + f.id + '" data-id="' + f.id + '">' + f.label + '</a>').join('');
 function apply() {
   const h = location.hash.replace('#' + PREFIX, '');
-  const id = FILTERS.some(f => f.id === h) ? h : 'all';
+  const id = FILTERS.some(f => f.id === h) ? h : DEFAULT;
   document.querySelectorAll('.col').forEach(c => {
     const cats = (c.dataset.category || '').split(' ');
     c.hidden = !(id === 'all' || cats.includes(id));
