@@ -109,4 +109,5 @@ function apply() {
 }
 window.addEventListener('hashchange', apply);
 apply();
+try{sessionStorage.setItem('projects-filter', id)}catch(e){}
 </script>
