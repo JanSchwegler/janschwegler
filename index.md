@@ -73,9 +73,8 @@
 .col h2 a{color:inherit;text-decoration:none}
 .col h2 a:hover{text-decoration:underline}
 .col img{max-width:100%;height:auto}
-.filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.5rem}
-.filter a{padding:.25rem .8rem;border:1px solid #888;border-radius:999px;text-decoration:none}
-.filter a.active{background:#444;border-color:#444;color:#fff}
+.filter{margin:1rem 0 1.5rem}
+.filter a.active{font-weight:bold;color:inherit;text-decoration:none}
 @media (max-width:700px){.col{flex-basis:100%}}
 </style>
 
@@ -161,7 +160,7 @@ const FILTERS = [
 ];
 const PREFIX = 'filter-';
 const nav = document.getElementById('filter');
-nav.innerHTML = FILTERS.map(f => '<a href="#' + PREFIX + f.id + '" data-id="' + f.id + '">' + f.label + '</a>').join('');
+nav.innerHTML = FILTERS.map(f => '<a href="#' + PREFIX + f.id + '" data-id="' + f.id + '">' + f.label + '</a>').join(' | ');
 function apply() {
   const h = location.hash.replace('#' + PREFIX, '');
   const id = FILTERS.some(f => f.id === h) ? h : 'all';
