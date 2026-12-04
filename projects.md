@@ -101,6 +101,7 @@ nav.innerHTML = FILTERS.map(f => '<a href="#' + PREFIX + f.id + '" data-id="' + 
 function apply() {
   const h = location.hash.replace('#' + PREFIX, '');
   const id = FILTERS.some(f => f.id === h) ? h : DEFAULT;
+  try{sessionStorage.setItem('projects-filter', id)}catch(e){}
   document.querySelectorAll('.col').forEach(c => {
     const cats = (c.dataset.category || '').split(' ');
     c.hidden = !(id === 'all' || cats.includes(id));
@@ -109,5 +110,4 @@ function apply() {
 }
 window.addEventListener('hashchange', apply);
 apply();
-try{sessionStorage.setItem('projects-filter', id)}catch(e){}
 </script>
