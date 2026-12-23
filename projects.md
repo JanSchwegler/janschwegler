@@ -83,6 +83,34 @@ These are some of the things I've been building and exploring. Have a look aroun
 
 </div>
 
+<div class="col" data-category="websites" markdown="1">
+
+## [3D Renders](#)
+[MEN1 C4D Character / comgd / COMGX / VICOM](#)
+
+</div>
+
+<div class="col" data-category="websites" markdown="1">
+
+## [Stupx (Rhino und so)](#)
+[Stupx](#)
+
+</div>
+
+<div class="col" data-category="websites" markdown="1">
+
+## [GGJ 2025](#)
+[GGJ](#)
+
+</div>
+
+<div class="col" data-category="websites" markdown="1">
+
+## [IUX](#)
+[IUX](#)
+
+</div>
+
 </div>
 
 <script>
