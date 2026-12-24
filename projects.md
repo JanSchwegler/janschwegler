@@ -149,6 +149,7 @@ function apply() {
     c.hidden = !(id === 'all' || cats.includes(id));
   });
   nav.querySelectorAll('a').forEach(a => a.classList.toggle('active', a.dataset.id === id));
+  try{sessionStorage.setItem('projects-list',JSON.stringify([...document.querySelectorAll('.col')].map(function(c){var a=c.querySelector('h2 a');return{url:a.pathname,title:a.textContent,cats:(c.dataset.category||'').split(' ')}})))}catch(e){}
 }
 window.addEventListener('hashchange', apply);
 apply();
