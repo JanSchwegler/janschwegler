@@ -1,4 +1,8 @@
-[← Projects](/janschwegler/projects#filter-featured){: .back}
+---
+title: The Shader Planetarium
+---
+
+[← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
 
 # The Shader Planetarium
 A deep dive into the foundations of shader programming with GLSL and SDFs.
@@ -36,14 +40,14 @@ I wanted to learn the fundamentals of shader programming in plain code, with non
 Music: Name · Assets: Name
 
 ---
-[← Back to Projects](/janschwegler/projects#filter-featured){: .back}
+[← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
 
 <nav id="pn">Titel</nav>
 <script>
 try{var f=sessionStorage.getItem('projects-filter')||'featured';var all=JSON.parse(sessionStorage.getItem('projects-list')||'[]');var n=function(p){return p.replace(/\.html$|\/$/g,'')};var list=all.filter(function(p){return f==='all'||p.cats.indexOf(f)>-1});var i=list.findIndex(function(p){return n(p.url)===n(location.pathname)});if(i>-1&&list.length>1){var a=list[(i-1+list.length)%list.length],b=list[(i+1)%list.length];document.getElementById('pn').innerHTML='<a href="'+a.url+'">← '+a.title+'</a> | <a href="'+b.url+'">'+b.title+' →</a>'}}catch(e){}
-console.log all;
+console.log(all);
 </script>
 
 <script>
-try{var f=sessionStorage.getItem('projects-filter');if(f)document.querySelectorAll('a.back').forEach(function(a){a.href='/janschwegler/projects#filter-'+f})}catch(e){}
+try{var f=sessionStorage.getItem('projects-filter');if(f)document.querySelectorAll('a.back').forEach(function(a){a.href='{{ site.baseurl }}/projects/#filter-'+f})}catch(e){}
 </script>
