@@ -1,12 +1,12 @@
 ---
-title: unknows life
+title: unknown life
 ---
 
 <link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
 
 [← Projects]({{ site.baseurl }}/projects#filter-featured){: .back}
 
-# unknows life
+# unknown life
 A deep dive into the foundations of shader programming with GLSL and SDFs.
 
 ![Description](HERO-IMAGE-LINK)
