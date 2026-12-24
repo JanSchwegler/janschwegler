@@ -2,6 +2,10 @@
 title: Title
 ---
 
+<style>
+table tr:first-child:has(th:empty){display:none}
+</style>
+
 [← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
 
 # Title
@@ -9,7 +13,7 @@ A deep dive into the foundations of shader programming with GLSL and SDFs.
 
 ![Description](HERO-IMAGE-LINK)
 
-|   |   |
+|||
 |---|---|
 | **Year**   | 09.2025 – 01.2026 |
 | **Medium** | Website |

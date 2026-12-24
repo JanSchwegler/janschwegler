@@ -2,6 +2,10 @@
 title: The Shader Planetarium
 ---
 
+<style>
+table tr:first-child:has(th:empty){display:none}
+</style>
+
 [← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
 
 # The Shader Planetarium
