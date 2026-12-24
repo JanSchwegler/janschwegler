@@ -6,7 +6,7 @@ title: The Shader Planetarium
 table tr:first-child:has(th:empty){display:none}
 </style>
 
-[← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
+[← Projects]({{ site.baseurl }}/projects#filter-featured){: .back}
 
 # The Shader Planetarium
 A deep dive into the foundations of shader programming with GLSL and SDFs.
@@ -47,7 +47,7 @@ Me (Jan Schwegler):
 Name:
 
 ---
-[← Projects]({{ site.baseurl }}/projects/#filter-featured){: #back-bottom .back}
+[← Projects]({{ site.baseurl }}/projects#filter-featured){: #back-bottom .back}
 
 <nav id="pn"></nav>
 

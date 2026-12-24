@@ -2,11 +2,9 @@
 title: unknows life
 ---
 
-<style>
-.meta thead{display:none}
-</style>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
 
-[← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
+[← Projects]({{ site.baseurl }}/projects#filter-featured){: .back}
 
 # unknows life
 A deep dive into the foundations of shader programming with GLSL and SDFs.
@@ -51,7 +49,7 @@ Me (Jan Schwegler):
 Name:
 
 ---
-[← Projects]({{ site.baseurl }}/projects/#filter-featured){: #back-bottom .back}
+[← Projects]({{ site.baseurl }}/projects#filter-featured){: #back-bottom .back}
 
 <nav id="pn"></nav>
 
