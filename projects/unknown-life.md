@@ -55,8 +55,4 @@ Name:
 
 <nav id="pn"></nav>
 
-<script>
-try{var f=sessionStorage.getItem('projects-filter')||'featured';var all=JSON.parse(sessionStorage.getItem('projects-list')||'[]');var n=function(p){return p.replace(/\.html$|\/$/g,'')};var list=all.filter(function(p){return f==='all'||p.cats.indexOf(f)>-1});var i=list.findIndex(function(p){return n(p.url)===n(location.pathname)});if(i>-1&&list.length>1){var a=list[(i-1+list.length)%list.length],b=list[(i+1)%list.length];document.getElementById('pn').innerHTML='<a href="'+a.url+'">← Previous: '+a.title+'</a> | <a href="'+b.url+'">Next: '+b.title+' →</a>';var t=document.getElementById('back-bottom');if(t)t.remove()}}catch(e){}
-
-try{var f=sessionStorage.getItem('projects-filter');if(f)document.querySelectorAll('a.back').forEach(function(a){a.href='{{ site.baseurl }}/projects#filter-'+f})}catch(e){}
-</script>
+<script src="{{ site.baseurl }}/assets/project.js"></script>
