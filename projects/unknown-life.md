@@ -1,25 +1,26 @@
 ---
-title: Title
+title: unknows life
 ---
 
 <style>
-table tr:first-child:has(th:empty){display:none}
+.meta thead{display:none}
 </style>
 
 [← Projects]({{ site.baseurl }}/projects/#filter-featured){: .back}
 
-# Title
+# unknows life
 A deep dive into the foundations of shader programming with GLSL and SDFs.
 
 ![Description](HERO-IMAGE-LINK)
 
-|||
+|   |   |
 |---|---|
 | **Year**   | 09.2025 – 01.2026 |
 | **Medium** | Website |
 | **Team**   | Solo project |
 | **Role**   | Design & Code |
 | **Tools**  | `GLSL` `three.js` `vite` |
+{: .meta}
 
 ## [Website](https://justraika.github.io/Men5/)  
 [Documentation and Snippets](https://github.com/JustRaika/Men5/wiki)  
