@@ -2,19 +2,7 @@
 title: Projects
 ---
 
-<style>
-.cols{display:flex;flex-wrap:wrap;gap:1rem 2rem}
-.col{flex:0 0 calc(50% - 1rem);min-width:0;box-sizing:border-box}
-.col[hidden]{display:none}
-.col h2 a{color:inherit;text-decoration:none}
-.col h2 a:hover{text-decoration:underline}
-.col h2 p{color:inherit;text-decoration:none}
-.col img{max-width:100%;height:auto}
-.filter{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 1.5rem}
-.filter a{padding:.25rem .8rem;border:1px solid #888;border-radius:999px;text-decoration:none}
-.filter a.active{background:#444;border-color:#444;color:#fff}
-@media (max-width:700px){.col{flex-basis:100%}}
-</style>
+<link rel="stylesheet" href="{{ site.baseurl }}/assets/style.css">
 
 # Projects
 
@@ -40,7 +28,7 @@ These are some of the things I've been building and exploring. Have a look aroun
 
 <div class="col" data-category="websites experiences" markdown="1">
 
-## [Gattaca]({{ site.baseurl }}/projects/unknown)
+## [Gattaca]({{ site.baseurl }}/projects/gattaca)
 [![Gattaca](https://github.com/JanSchwegler/di-dides-gattaca/blob/main/assets/files/stillframe-gattaca-02.png?raw=true)Description](https://janschwegler.github.io/di-dides-gattaca/)
 
 </div>
